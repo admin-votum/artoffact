@@ -1,0 +1,35 @@
+{
+  "expo": {
+    "name": "λ ArtOfFact",
+    "slug": "artoffact",
+    "scheme": "artoffact",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "dark",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "ink.artoffact.app",
+      "infoPlist": {
+        "ITSAppUsesNonExemptEncryption": false
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#181815",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      }
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "owner": "deframeds-team",
+    "extra": {
+      "eas": {
+        "projectId": "7bd43be5-eae5-40f7-9495-fe5dd255f0b4"
+      }
+    }
+  }
+}
